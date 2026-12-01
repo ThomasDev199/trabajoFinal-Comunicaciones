@@ -542,3 +542,26 @@ body:has(.theme-check:checked) .hero-bottom { border-color: #34425e; }
   .quick-links { gap: 7px; }
   .quick-links a { padding: 7px 9px; }
 }
+
+/* Evidence detail pages */
+.evidence-link { display: block; color: inherit; text-decoration: none; border-radius: 19px; }
+.evidence-link:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
+.evidence-cta { display: inline-flex; align-items: center; gap: 7px; margin-top: 15px; color: var(--primary); font-size: 11px; font-weight: 800; }
+.evidence-cta span { font-size: 15px; transition: transform .2s; }
+.evidence-link:hover .evidence-cta span { transform: translate(3px,-2px); }
+.evidence-detail-page { min-height: 100vh; padding: 70px 0; background: #f7f9fd; }
+.detail-back { display: inline-block; margin-bottom: 24px; color: var(--primary); font-size: 13px; font-weight: 700; text-decoration: none; }
+.detail-card { display: grid; grid-template-columns: .85fr 1.15fr; overflow: hidden; border: 1px solid var(--line); border-radius: 23px; background: white; box-shadow: var(--shadow); }
+.detail-art { display: grid; min-height: 390px; place-items: center; background: linear-gradient(135deg,#e7edff,#f1edff); }
+.detail-art-02 { background: linear-gradient(135deg,#e4f6ef,#eff8f4); }
+.detail-art-03 { background: linear-gradient(135deg,#fff0e6,#fff7f1); }
+.detail-art span { color: rgba(36,87,214,.32); font: 800 clamp(90px,15vw,170px) "Manrope",sans-serif; }
+.detail-copy { align-self: center; padding: clamp(28px,6vw,65px); }
+.detail-copy h1 { margin: 17px 0; color: var(--navy); font: 800 clamp(28px,4vw,42px) "Manrope",sans-serif; line-height: 1.2; }
+.detail-copy > p:not(.detail-file) { color: #4d5b74; font-size: 14px; line-height: 1.9; }
+.detail-download { display: inline-flex; align-items: center; gap: 10px; margin-top: 20px; padding: 14px 20px; border-radius: 10px; background: var(--primary); color: white; font-size: 13px; font-weight: 800; text-decoration: none; transition: transform .2s,box-shadow .2s; }
+.detail-download:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(36,87,214,.25); }
+.detail-download span { font-size: 18px; }
+.detail-file { margin-top: 13px; color: #8996ae; font-size: 10px; overflow-wrap: anywhere; }
+@media (max-width: 700px) { .detail-card { grid-template-columns: 1fr; } .detail-art { min-height: 210px; } .evidence-detail-page { padding: 35px 0; } }
+.detail-art-04 { background: linear-gradient(135deg,#e7edff,#f1edff); }
