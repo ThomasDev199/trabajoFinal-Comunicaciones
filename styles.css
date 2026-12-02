@@ -634,3 +634,19 @@ body:has(.theme-check:checked) .topic-example,body:has(.theme-check:checked) .mo
 .detail-file { margin-top: 13px; color: #8996ae; font-size: 10px; overflow-wrap: anywhere; }
 @media (max-width: 700px) { .detail-card { grid-template-columns: 1fr; } .detail-art { min-height: 210px; } .evidence-detail-page { padding: 35px 0; } }
 .detail-art-04 { background: linear-gradient(135deg,#e7edff,#f1edff); }
+
+/* Índice visual de los diez temas de la guía */
+.topic-index { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:14px; margin:0 0 62px; }
+.topic-index-card { min-height:150px; display:flex; flex-direction:column; align-items:flex-start; padding:19px; border:1px solid #e0e7f3; border-radius:18px; color:var(--ink); background:#fff; box-shadow:0 8px 25px rgba(28,48,88,.045); text-decoration:none; transition:transform .2s,border-color .2s,box-shadow .2s; }
+.topic-index-card:hover { transform:translateY(-4px); border-color:#b6c9fa; box-shadow:0 15px 30px rgba(28,48,88,.1); }
+.topic-index-card:focus-visible { outline:3px solid var(--primary); outline-offset:3px; }
+.topic-index-card > span { width:38px; height:38px; display:grid; place-items:center; margin-bottom:14px; border-radius:12px; color:var(--primary); background:var(--primary-soft); font-size:20px; }
+.topic-index-card b { color:var(--navy); font:800 13px "Manrope",sans-serif; line-height:1.45; }
+.topic-index-card small { margin-top:6px; color:#78859b; font-size:10px; line-height:1.55; }
+#tema-pilares,#tema-subjetivo,#tema-forma,#tema-tipos,#tema-funciones,#tema-no-verbal,#tema-comparacion,#tema-jakobson,#tema-accion,#tema-significado { scroll-margin-top:100px; }
+body:has(.theme-check:checked) .topic-index-card { color:var(--ink); background:#1b2945; border-color:#34425e; }
+body:has(.theme-check:checked) .topic-index-card b { color:#f0f4ff; }
+body:has(.theme-check:checked) .topic-index-card small { color:#b3bfd4; }
+@media(max-width:1000px) { .topic-index { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:650px) { .topic-index { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-bottom:46px; } .topic-index-card { min-height:140px; padding:15px; } }
+@media(max-width:380px) { .topic-index { grid-template-columns:1fr; } .topic-index-card { min-height:0; } }
